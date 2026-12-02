@@ -30,7 +30,7 @@
     "@tsconfig/node24": "24.0.6",
     "@types/console-log-level": "1.4.5",
     "@types/jest": "30.0.0",
-    "@types/node": "24.19.3",
+    "@types/node": "24.19.4",
     "@types/semver": "^7",
     "@vercel/ncc": "0.45.0",
     "eslint": "10.15.0",
