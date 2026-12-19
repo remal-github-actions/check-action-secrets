@@ -32,7 +32,7 @@
     "@types/jest": "30.0.0",
     "@types/node": "24.19.5",
     "@types/semver": "^7",
-    "@vercel/ncc": "0.45.0",
+    "@vercel/ncc": "0.45.1",
     "eslint": "10.16.0",
     "eslint-config-prettier": "10.2.0",
     "eslint-import-resolver-typescript": "4.4.6",
